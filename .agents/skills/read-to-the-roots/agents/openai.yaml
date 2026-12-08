@@ -1,0 +1,6 @@
+interface:
+  display_name: "把书读完"
+  short_description: "主动领读、侦探式精读、元典溯源与三读贯通"
+  default_prompt: "使用 $read-to-the-roots 陪我读这本书，主动讲解。"
+policy:
+  allow_implicit_invocation: true
